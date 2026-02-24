@@ -1,0 +1,46 @@
+cd ~/project2-rag
+
+# Create .gitignore
+cat > .gitignore << 'EOF'
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Vector Database
+chroma_db/
+chroma_db_ollama/
+
+# Environment Variables
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Chat history (if any)
+chat_history.json
+
+# Test files
+test_*.py
+EOF
+# Documents - Keep sample PDFs, ignore user-added documents
+# documents/*.pdf  # Uncomment this if you want to ignore all PDFs
